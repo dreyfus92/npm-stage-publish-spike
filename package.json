@@ -1,0 +1,21 @@
+{
+  "name": "@dreyfus92/npm-stage-test",
+  "version": "0.0.3",
+  "description": "Throwaway package for npm staged publishing spike",
+  "type": "module",
+  "main": "src/index.js",
+  "files": [
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dreyfus92/npm-stage-publish-spike.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "libnpmpack": "^8.0.0",
+    "libnpmpublish": "^10.0.0"
+  }
+}

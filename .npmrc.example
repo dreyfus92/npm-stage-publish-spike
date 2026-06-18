@@ -1,0 +1,3 @@
+registry=https://registry.npmjs.org/
+# Do not commit real tokens. Use env var instead:
+# //registry.npmjs.org/:_authToken=${NPM_TOKEN}
