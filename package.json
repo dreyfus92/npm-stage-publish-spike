@@ -1,6 +1,6 @@
 {
   "name": "@dreyfus92/npm-stage-test",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Throwaway package for npm staged publishing spike",
   "type": "module",
   "main": "src/index.js",
